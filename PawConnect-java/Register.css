@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('images/pet_reg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.main {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgb(175, 173, 173);
+    backdrop-filter: blur(5px);
+    color: white;
+    border-radius: 15px;
+    padding: 30px 20px;
+}
+
+.main h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.main .input-box {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px inset rgb(166, 166, 166);
+    box-shadow: 0 0 10px;
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: rgb(247, 245, 243);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.btn {
+    width: 100%;
+    height: 45px;
+    background: rgb(103, 48, 2);
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(30, 29, 29);
+    cursor: pointer;
+    font-size: 16px;
+    color: rgb(242, 238, 238);
+    font-weight: 600;
+}
+
+.login {
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login p a {
+    color: rgba(123, 47, 6, 0.759);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login p a:hover {
+    text-decoration: underline;
+}
